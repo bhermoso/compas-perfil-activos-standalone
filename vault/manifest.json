@@ -1,6 +1,6 @@
 {
   "schema": "compas-encrypted-release/1",
-  "createdAt": "2026-12-15T21:18:56.068Z",
+  "createdAt": "2026-12-15T21:49:04.239Z",
   "repository": "bhermoso/compas-perfil-activos-standalone",
   "sourceCommit": "e9f7dd7012e80f7494b70e4eb9f7bd3d591ed63b",
   "encryption": {
@@ -9,9 +9,9 @@
     "keyPublished": false
   },
   "artifact": "vault/compas-reuniones.enc.json",
-  "artifactSha256": "0bdd0fb713bcfbfb4e9f54206ee13fc2763cfb58d00d24d2e528e97f3efea1d9",
-  "artifactBytes": 1543028,
-  "encryptedFiles": 80,
+  "artifactSha256": "d8582515841eb577c6f3b670c33f658f063b2cdc11dad3950074c2b06f679fcd",
+  "artifactBytes": 1547688,
+  "encryptedFiles": 82,
   "singleApplication": "mapeo/dist/index.html",
   "htmlSha256": "2539fc8ad593b30d2a5a490590f3b7d40d5a88137e772217a7bfdb38caf06334",
   "verification": {
@@ -29,7 +29,22 @@
     "cardAdminEntryAdded": true,
     "localAdminAccessTested": true,
     "adminFormSingleUseNonce": true,
-    "adminScreenshotObserved": true
+    "adminScreenshotObserved": true,
+    "remoteSimplifiedHomeObserved": {
+      "Zagra": true,
+      "Loja": true
+    },
+    "remoteNavigation": [
+      "Inicio",
+      "Perfil",
+      "Plan de Acción",
+      "Activos",
+      "Reunión"
+    ],
+    "interfaceUpdateApplied": true,
+    "savedBooksUnchanged": true,
+    "connectionAndScheduleUnchanged": true,
+    "ownerAndLocalAdminAccessVerified": true
   },
   "privacy": {
     "noRuntimeConfig": true,
