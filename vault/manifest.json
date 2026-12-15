@@ -1,0 +1,41 @@
+{
+  "schema": "compas-encrypted-release/1",
+  "createdAt": "2026-12-15T21:09:15.429Z",
+  "repository": "bhermoso/compas-perfil-activos-standalone",
+  "sourceCommit": "e9f7dd7012e80f7494b70e4eb9f7bd3d591ed63b",
+  "encryption": {
+    "algorithm": "AES-256-GCM",
+    "keyStorage": "Solo local; Windows DPAPI CurrentUser",
+    "keyPublished": false
+  },
+  "artifact": "vault/compas-reuniones.enc.json",
+  "artifactSha256": "3b706413c99d5dbe9c095dd20428245a9115a6a74a37b1792b80ad0cc2588f51",
+  "artifactBytes": 1537380,
+  "encryptedFiles": 78,
+  "singleApplication": "mapeo/dist/index.html",
+  "htmlSha256": "2539fc8ad593b30d2a5a490590f3b7d40d5a88137e772217a7bfdb38caf06334",
+  "verification": {
+    "originalSnapshotFilesVerified": 77,
+    "originalSnapshotExactBeforePortableFix": true,
+    "portableReviewFix": "check-review.cjs: huellas de fuentes congeladas; elimina dependencia externa ../sources",
+    "recoveredApplicationTests": 46,
+    "cryptoNegativeTestsPassed": true,
+    "publicCardFilesUnchanged": [
+      "index.html",
+      "conexion.json",
+      "acceso/index.html",
+      "acceso/conexion.json",
+      "ensayo/index.html",
+      ".nojekyll"
+    ],
+    "externalAuthenticationTested": false
+  },
+  "privacy": {
+    "noRuntimeConfig": true,
+    "noWorkbooks": true,
+    "noKeyInRepository": true
+  },
+  "retirement": {
+    "privateDuplicateDeletion": "Pendiente de confirmación final tras verificar publicación"
+  }
+}

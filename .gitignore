@@ -1,0 +1,9 @@
+private/
+restored/
+node_modules/
+*.dpapi
+*.key
+.env
+.env.*
+*.log
+*.pid
