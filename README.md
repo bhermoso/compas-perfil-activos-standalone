@@ -48,3 +48,9 @@ Solo subir el paquete cifrado y la documentación pública. No subir `mapeo/dist
 ## Pruebas
 
 `node tools/test-vault.cjs` verifica retorno íntegro, rechazo de clave incorrecta, manipulación del contenido o cabecera, rutas inseguras y duplicadas. El manifiesto de esta entrega registra también la recuperación real con la clave local y la coincidencia del snapshot con el repositorio de origen. No contiene la clave ni decisiones de los cuadernos.
+
+## Entrada de administrador desde la misma tarjeta
+
+La tarjeta ofrece «Administración (equipo anfitrión)», que abre `http://127.0.0.1:43283/`. Solo funciona en el ordenador del administrador y requiere su clave local de propietario. No es una contraseña de Sergio ni permite usar su buzón. La clave de acceso y la clave de cifrado son distintas y permanecen locales.
+
+El servicio `remote-session/admin-session.cjs`, incluido dentro del paquete cifrado actualizado, permite manejar el mismo navegador de trabajo del invitado a través de un intermediario solo local. El invitado conserva su identificación por correo y su horario. Esta vista comparte pantalla y datos con él; las ediciones son reales. La sesión administrativa usa cookie HttpOnly/SameSite Strict de una hora, rechaza orígenes ajenos y no expone archivos privados. Para trabajo propio fuera de la ventana del invitado, se conserva el panel completo de propietario.
